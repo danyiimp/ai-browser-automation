@@ -1,0 +1,18 @@
+[project]
+name = "ai-browser-automation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "langchain-core>=0.3.0",
+    "langchain-mcp-adapters>=0.1.0",
+    "langgraph>=0.2.0",
+    "playwright>=1.48.0",
+    "rich>=13.9.0",
+    "tiktoken>=0.8.0",
+    "python-dotenv>=1.1.1",
+    "mcp[cli]>=1.17.0",
+]
